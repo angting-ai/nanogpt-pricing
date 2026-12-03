@@ -1,0 +1,7222 @@
+[
+ {
+  "model": "kling-image-v4",
+  "resolution": "2048x2048",
+  "catalog_usd": 0.063,
+  "base": {
+   "status": 402,
+   "usd": "0.063",
+   "paid_usd": "0.0567",
+   "sats": "108",
+   "err": null
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Reference editing is not available for Kling Image V4.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Reference editing is not available for Kling Image V4.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  }
+ },
+ {
+  "model": "speridlabs/iris-z",
+  "resolution": "square_hd",
+  "catalog_usd": 0.1,
+  "base": {
+   "status": 402,
+   "usd": "0.1",
+   "paid_usd": "0.09",
+   "sats": "171",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.14",
+   "paid_usd": "0.126",
+   "sats": "239",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'This Iris-Z mode requires exactly one input image.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  },
+  "iris_mode=text-to-image": {
+   "status": 402,
+   "usd": "0.1",
+   "paid_usd": "0.09",
+   "sats": "171",
+   "err": null
+  },
+  "ref1+iris_mode=text-to-image": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text generation does not accept image inputs. Select a depth mode.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  },
+  "iris_mode=text-to-rgbd": {
+   "status": 402,
+   "usd": "0.14",
+   "paid_usd": "0.126",
+   "sats": "239",
+   "err": null
+  },
+  "ref1+iris_mode=text-to-rgbd": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text generation does not accept image inputs. Select a depth mode.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  },
+  "iris_mode=depth-to-image": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'This Iris-Z mode requires exactly one input image.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  },
+  "ref1+iris_mode=depth-to-image": {
+   "status": 402,
+   "usd": "0.14",
+   "paid_usd": "0.126",
+   "sats": "239",
+   "err": null
+  },
+  "iris_mode=depth-estimation": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'This Iris-Z mode requires exactly one input image.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  },
+  "ref1+iris_mode=depth-estimation": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  }
+ },
+ {
+  "model": "speridlabs/iris-z/small",
+  "resolution": "square_hd",
+  "catalog_usd": 0.03,
+  "base": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'This Iris-Z mode requires exactly one input image.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  },
+  "iris_mode=text-to-image": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref1+iris_mode=text-to-image": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text generation does not accept image inputs. Select a depth mode.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  },
+  "iris_mode=text-to-rgbd": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  },
+  "ref1+iris_mode=text-to-rgbd": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text generation does not accept image inputs. Select a depth mode.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  },
+  "iris_mode=depth-to-image": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'This Iris-Z mode requires exactly one input image.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  },
+  "ref1+iris_mode=depth-to-image": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  },
+  "iris_mode=depth-estimation": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'This Iris-Z mode requires exactly one input image.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  },
+  "ref1+iris_mode=depth-estimation": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  }
+ },
+ {
+  "model": "bria/rmbg-3",
+  "resolution": "auto",
+  "catalog_usd": 0.018,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'BRIA RMBG-3.0 requires exactly one input image.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.018",
+   "paid_usd": "0.0162",
+   "sats": "31",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'BRIA RMBG-3.0 requires exactly one input image.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  }
+ },
+ {
+  "model": "recraft/v4.1/flash/v2/text-to-image",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.007,
+  "base": {
+   "status": 402,
+   "usd": "0.007",
+   "paid_usd": "0.0063",
+   "sats": "12",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.007",
+   "paid_usd": "0.0063",
+   "sats": "12",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.007",
+   "paid_usd": "0.0063",
+   "sats": "12",
+   "err": null
+  }
+ },
+ {
+  "model": "recraft/vectorize/pro",
+  "resolution": "auto",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "krea/v3/lora",
+  "resolution": "auto",
+  "catalog_usd": 0.12,
+  "base": {
+   "status": 402,
+   "usd": "0.12",
+   "paid_usd": "0.108",
+   "sats": "205",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.16",
+   "paid_usd": "0.144",
+   "sats": "273",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.2",
+   "paid_usd": "0.18",
+   "sats": "341",
+   "err": null
+  },
+  "reasoning_level=high": {
+   "status": 402,
+   "usd": "0.16",
+   "paid_usd": "0.144",
+   "sats": "273",
+   "err": null
+  },
+  "ref1+reasoning_level=high": {
+   "status": 402,
+   "usd": "0.2",
+   "paid_usd": "0.18",
+   "sats": "341",
+   "err": null
+  },
+  "reasoning_level=ultra": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Krea 3 LoRA reasoning_level must be medium or high without reference images; ultra requires a reference image.', 'code': 'INVALID_IMAGE_INPUT'}"
+  },
+  "ref1+reasoning_level=ultra": {
+   "status": 402,
+   "usd": "0.2",
+   "paid_usd": "0.18",
+   "sats": "341",
+   "err": null
+  }
+ },
+ {
+  "model": "wavespeed-ai/depth-pro-2/image",
+  "resolution": "auto",
+  "catalog_usd": 0.01,
+  "base": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "wavespeed-ai/kandinsky/image-sr-2.0",
+  "resolution": "4k",
+  "catalog_usd": 0.05,
+  "base": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "minimax-h3-image",
+  "resolution": "1k",
+  "catalog_usd": 0.03,
+  "base": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'MiniMax H3 Image references require sides of 128–8192 pixels and an aspect ratio no greater than 4:1.', 'code': 'INVALID_IMAGE_INPUT'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'MiniMax H3 Image references require sides of 128–8192 pixels and an aspect ratio no greater than 4:1.', 'code': 'INVALID_IMAGE_INPUT'}"
+  }
+ },
+ {
+  "model": "minimax/h3-image-highspeed",
+  "resolution": "1k",
+  "catalog_usd": 0.042,
+  "base": {
+   "status": 402,
+   "usd": "0.042",
+   "paid_usd": "0.0378",
+   "sats": "72",
+   "err": null
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'MiniMax H3 Image references require sides of 128–8192 pixels and an aspect ratio no greater than 4:1.', 'code': 'INVALID_IMAGE_INPUT'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'MiniMax H3 Image references require sides of 128–8192 pixels and an aspect ratio no greater than 4:1.', 'code': 'INVALID_IMAGE_INPUT'}"
+  }
+ },
+ {
+  "model": "wavespeed-ai/p-h3-image/text-to-image",
+  "resolution": "1k",
+  "catalog_usd": 0.02,
+  "base": {
+   "status": 402,
+   "usd": "0.02",
+   "paid_usd": "0.018",
+   "sats": "35",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.035",
+   "paid_usd": "0.0315",
+   "sats": "60",
+   "err": null
+  }
+ },
+ {
+  "model": "bytedance/seedream-v5.5",
+  "resolution": "1k",
+  "catalog_usd": 0.02,
+  "base": {
+   "status": 402,
+   "usd": "0.02",
+   "paid_usd": "0.018",
+   "sats": "35",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.028",
+   "paid_usd": "0.0252",
+   "sats": "48",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.036",
+   "paid_usd": "0.0324",
+   "sats": "62",
+   "err": null
+  }
+ },
+ {
+  "model": "bytedance/seedream-v5.5/layer-decomposition",
+  "resolution": "1k",
+  "catalog_usd": 0.6,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Layer decomposition requires exactly one input image.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.6",
+   "paid_usd": "0.54",
+   "sats": "1023",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Invalid Seedream 5.5 input image count.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  }
+ },
+ {
+  "model": "topaz-image-upscale",
+  "resolution": "scale",
+  "catalog_usd": null,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "topaz_model=High Fidelity V2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1+topaz_model=High Fidelity V2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "topaz_model=High Fidelity V3": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1+topaz_model=High Fidelity V3": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "topaz_model=Low Resolution V2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1+topaz_model=Low Resolution V2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "topaz_model=CGI": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1+topaz_model=CGI": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "topaz_model=Text Refine": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1+topaz_model=Text Refine": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "topaz_model=Bloom 2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1+topaz_model=Bloom 2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "topaz_model=Bloom": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1+topaz_model=Bloom": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "topaz_model=Bloom Realism": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1+topaz_model=Bloom Realism": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "topaz_model=Wonder 4": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Wonder 4 and Detail require a 2k, 4k, or 8k target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1+topaz_model=Wonder 4": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Wonder 4 and Detail require a 2k, 4k, or 8k target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "topaz_model=Wonder 3.5": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1+topaz_model=Wonder 3.5": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "topaz_model=Wonder 3": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1+topaz_model=Wonder 3": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "topaz_model=Wonder 2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1+topaz_model=Wonder 2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "topaz_model=Wonder": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1+topaz_model=Wonder": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "topaz_model=Recover 3": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1+topaz_model=Recover 3": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "topaz_model=Standard MAX": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1+topaz_model=Standard MAX": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "topaz_model=Redefine": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1+topaz_model=Redefine": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "topaz_model=Detail": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Wonder 4 and Detail require a 2k, 4k, or 8k target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1+topaz_model=Detail": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Wonder 4 and Detail require a 2k, 4k, or 8k target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  }
+ },
+ {
+  "model": "topaz-transparent-upscale",
+  "resolution": "scale",
+  "catalog_usd": null,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  }
+ },
+ {
+  "model": "topaz-denoise-max",
+  "resolution": "source",
+  "catalog_usd": null,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  }
+ },
+ {
+  "model": "topaz-super-focus",
+  "resolution": "source",
+  "catalog_usd": null,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "topaz_model=Super Focus V2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  },
+  "ref1+topaz_model=Super Focus V2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Text prompts are supported only by Bloom algorithms with a target resolution.', 'code': 'INVALID_TOPAZ_IMAGE_REQUEST'}"
+  }
+ },
+ {
+  "model": "blackforestlabs/flux-3/klein/text-to-image",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.009,
+  "base": {
+   "status": 402,
+   "usd": "0.009",
+   "paid_usd": "0.0081",
+   "sats": "16",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.009",
+   "paid_usd": "0.0081",
+   "sats": "16",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.009",
+   "paid_usd": "0.0081",
+   "sats": "16",
+   "err": null
+  }
+ },
+ {
+  "model": "blackforestlabs/flux-3/klein/base/text-to-image",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.026999999999999996,
+  "base": {
+   "status": 402,
+   "usd": "0.027",
+   "paid_usd": "0.0243",
+   "sats": "47",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.027",
+   "paid_usd": "0.0243",
+   "sats": "47",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.027",
+   "paid_usd": "0.0243",
+   "sats": "46",
+   "err": null
+  }
+ },
+ {
+  "model": "qwen-image-3-uncensored",
+  "resolution": "1k",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Qwen Image 3 Uncensored supports text-to-image. Use Qwen Edit Uncensored for image editing.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Qwen Image 3 Uncensored supports text-to-image. Use Qwen Edit Uncensored for image editing.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  }
+ },
+ {
+  "model": "qwen-edit-uncensored",
+  "resolution": "1k",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Qwen Edit Uncensored requires one to three input images.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Your input image is too small (64x64). Use an image at least 256x256 pixels.', 'code': 'IMAGE_INPUT_TOO_SMALL', 'type': 'IMAGE_INPUT_TOO_SMALL'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Your input image is too small (64x64). Use an image at least 256x256 pixels.', 'code': 'IMAGE_INPUT_TOO_SMALL', 'type': 'IMAGE_INPUT_TOO_SMALL'}"
+  }
+ },
+ {
+  "model": "qwen-image-2.1-turbo",
+  "resolution": "1k",
+  "catalog_usd": 0.0272,
+  "base": {
+   "status": 402,
+   "usd": "0.0272",
+   "paid_usd": "0.02448",
+   "sats": "47",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0272",
+   "paid_usd": "0.02448",
+   "sats": "47",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0272",
+   "paid_usd": "0.02448",
+   "sats": "47",
+   "err": null
+  }
+ },
+ {
+  "model": "wavespeed-ai/qwen-image-2.1/text-to-image",
+  "resolution": "1k",
+  "catalog_usd": 0.02,
+  "base": {
+   "status": 402,
+   "usd": "0.02",
+   "paid_usd": "0.018",
+   "sats": "35",
+   "err": null
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Use a Qwen Image 2.1 Edit model when providing reference images.', 'code': 'INVALID_IMAGE_INPUT'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Use a Qwen Image 2.1 Edit model when providing reference images.', 'code': 'INVALID_IMAGE_INPUT'}"
+  }
+ },
+ {
+  "model": "wavespeed-ai/qwen-image-2.1/edit",
+  "resolution": "1k",
+  "catalog_usd": 0.03,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Qwen Image 2.1 Edit requires 1 to 10 reference images.', 'code': 'INVALID_IMAGE_INPUT'}"
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  }
+ },
+ {
+  "model": "wavespeed-ai/qwen-image-2.1/text-to-image-lora",
+  "resolution": "1k",
+  "catalog_usd": 0.035,
+  "base": {
+   "status": 402,
+   "usd": "0.035",
+   "paid_usd": "0.0315",
+   "sats": "60",
+   "err": null
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Use a Qwen Image 2.1 Edit model when providing reference images.', 'code': 'INVALID_IMAGE_INPUT'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Use a Qwen Image 2.1 Edit model when providing reference images.', 'code': 'INVALID_IMAGE_INPUT'}"
+  }
+ },
+ {
+  "model": "wavespeed-ai/qwen-image-2.1/edit-lora",
+  "resolution": "1k",
+  "catalog_usd": 0.045,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Qwen Image 2.1 Edit requires 1 to 10 reference images.', 'code': 'INVALID_IMAGE_INPUT'}"
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.045",
+   "paid_usd": "0.0405",
+   "sats": "77",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.045",
+   "paid_usd": "0.0405",
+   "sats": "77",
+   "err": null
+  }
+ },
+ {
+  "model": "wavespeed-ai/anima/text-to-image",
+  "resolution": "1k",
+  "catalog_usd": 0.01,
+  "base": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Anima accepts at most one reference image.', 'code': 'INVALID_IMAGE_INPUT'}"
+  }
+ },
+ {
+  "model": "wavespeed-ai/anima/text-to-image-lora",
+  "resolution": "1k",
+  "catalog_usd": 0.015,
+  "base": {
+   "status": 402,
+   "usd": "0.015",
+   "paid_usd": "0.0135",
+   "sats": "26",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.015",
+   "paid_usd": "0.0135",
+   "sats": "26",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Anima accepts at most one reference image.', 'code': 'INVALID_IMAGE_INPUT'}"
+  }
+ },
+ {
+  "model": "fal-ai/birefnet/v2",
+  "resolution": "auto",
+  "catalog_usd": 0.01,
+  "base": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  }
+ },
+ {
+  "model": "fal-ai/marigold-v2",
+  "resolution": "auto",
+  "catalog_usd": 0.03,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': {'message': 'An uploaded image is required for Marigold V2 Depth.', 'type': 'invalid_request_error', 'code': 'missing_image_input'}, 'code': 'missing_"
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Marigold V2 requires exactly one input image.', 'code': 'INVALID_MARIGOLD_V2_REQUEST'}"
+  }
+ },
+ {
+  "model": "wavespeed-ai/sam3-image",
+  "resolution": "auto",
+  "catalog_usd": 0.005,
+  "base": {
+   "status": 402,
+   "usd": "0.005",
+   "paid_usd": "0.0045",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.005",
+   "paid_usd": "0.0045",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.005",
+   "paid_usd": "0.0045",
+   "sats": "9",
+   "err": null
+  }
+ },
+ {
+  "model": "nvidia/cosmos-3-super/text-to-image",
+  "resolution": "square_hd",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  }
+ },
+ {
+  "model": "fal-ai/bernini-r/edit-image",
+  "resolution": "auto",
+  "catalog_usd": 0.03,
+  "base": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  }
+ },
+ {
+  "model": "kitani/morgana-v1.2",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.01,
+  "base": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Morgana v1.2 does not support imageDataUrl.', 'code': 'invalid_request_error'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Morgana v1.2 does not support imageDataUrls.', 'code': 'invalid_request_error'}"
+  },
+  "quality=low": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref1+quality=low": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Morgana v1.2 does not support imageDataUrl.', 'code': 'invalid_request_error'}"
+  },
+  "quality=high": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref1+quality=high": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Morgana v1.2 does not support imageDataUrl.', 'code': 'invalid_request_error'}"
+  }
+ },
+ {
+  "model": "fal-ai/moss-image",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.052428800000000005,
+  "base": {
+   "status": 402,
+   "usd": "0.052429",
+   "paid_usd": "0.0471861",
+   "sats": "90",
+   "err": null
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'MOSS Image supports text-to-image only; reference images are not supported.'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'MOSS Image supports text-to-image only; reference images are not supported.'}"
+  }
+ },
+ {
+  "model": "fal-ai/boogu-image",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.041943039999999994,
+  "base": {
+   "status": 402,
+   "usd": "0.041942",
+   "paid_usd": "0.0377478",
+   "sats": "72",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.041942",
+   "paid_usd": "0.0377478",
+   "sats": "72",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.041942",
+   "paid_usd": "0.0377478",
+   "sats": "72",
+   "err": null
+  }
+ },
+ {
+  "model": "fal-ai/boogu-image/edit",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.041943039999999994,
+  "base": {
+   "status": 402,
+   "usd": "0.041942",
+   "paid_usd": "0.0377478",
+   "sats": "72",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.041942",
+   "paid_usd": "0.0377478",
+   "sats": "72",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "gpt-image-2.6-flare",
+  "resolution": "1k",
+  "catalog_usd": 0.089556,
+  "base": {
+   "status": 402,
+   "usd": "0.090304",
+   "paid_usd": "0.0812736",
+   "sats": "154",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.9815936",
+   "paid_usd": "0.88343424",
+   "sats": "1674",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "1.8728832",
+   "paid_usd": "1.68559488",
+   "sats": "3192",
+   "err": null
+  }
+ },
+ {
+  "model": "gpt-image-2.6-sunburst",
+  "resolution": "1k",
+  "catalog_usd": 0.089556,
+  "base": {
+   "status": 402,
+   "usd": "0.090304",
+   "paid_usd": "0.0812736",
+   "sats": "154",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.9815936",
+   "paid_usd": "0.88343424",
+   "sats": "1673",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "1.8728832",
+   "paid_usd": "1.68559488",
+   "sats": "3193",
+   "err": null
+  }
+ },
+ {
+  "model": "openai/gpt-image-2.5/flare/text-to-image",
+  "resolution": "1k",
+  "catalog_usd": 0.153,
+  "base": {
+   "status": 402,
+   "usd": "0.153",
+   "paid_usd": "0.1377",
+   "sats": "261",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.1785",
+   "paid_usd": "0.16065",
+   "sats": "305",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.204",
+   "paid_usd": "0.1836",
+   "sats": "348",
+   "err": null
+  }
+ },
+ {
+  "model": "openai/gpt-image-2.5/flare/edit",
+  "resolution": "1k",
+  "catalog_usd": 0.1785,
+  "base": {
+   "status": 402,
+   "usd": "0.153",
+   "paid_usd": "0.1377",
+   "sats": "261",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.1785",
+   "paid_usd": "0.16065",
+   "sats": "305",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.204",
+   "paid_usd": "0.1836",
+   "sats": "348",
+   "err": null
+  }
+ },
+ {
+  "model": "openai/gpt-image-2.5/sunburst/text-to-image",
+  "resolution": "1k",
+  "catalog_usd": 0.153,
+  "base": {
+   "status": 402,
+   "usd": "0.153",
+   "paid_usd": "0.1377",
+   "sats": "261",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.1785",
+   "paid_usd": "0.16065",
+   "sats": "305",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.204",
+   "paid_usd": "0.1836",
+   "sats": "348",
+   "err": null
+  }
+ },
+ {
+  "model": "openai/gpt-image-2.5/sunburst/edit",
+  "resolution": "1k",
+  "catalog_usd": 0.1785,
+  "base": {
+   "status": 402,
+   "usd": "0.153",
+   "paid_usd": "0.1377",
+   "sats": "261",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.1785",
+   "paid_usd": "0.16065",
+   "sats": "305",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.204",
+   "paid_usd": "0.1836",
+   "sats": "348",
+   "err": null
+  }
+ },
+ {
+  "model": "ideogram/vector",
+  "resolution": "auto",
+  "catalog_usd": 0.272,
+  "base": {
+   "status": 402,
+   "usd": "0.272",
+   "paid_usd": "0.2448",
+   "sats": "464",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.272",
+   "paid_usd": "0.2448",
+   "sats": "464",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.272",
+   "paid_usd": "0.2448",
+   "sats": "464",
+   "err": null
+  },
+  "quality=low": {
+   "status": 402,
+   "usd": "0.221",
+   "paid_usd": "0.1989",
+   "sats": "377",
+   "err": null
+  },
+  "ref1+quality=low": {
+   "status": 402,
+   "usd": "0.221",
+   "paid_usd": "0.1989",
+   "sats": "377",
+   "err": null
+  },
+  "quality=high": {
+   "status": 402,
+   "usd": "0.34",
+   "paid_usd": "0.306",
+   "sats": "580",
+   "err": null
+  },
+  "ref1+quality=high": {
+   "status": 402,
+   "usd": "0.544",
+   "paid_usd": "0.4896",
+   "sats": "927",
+   "err": null
+  },
+  "mode=simple": {
+   "status": 402,
+   "usd": "0.272",
+   "paid_usd": "0.2448",
+   "sats": "464",
+   "err": null
+  },
+  "ref1+mode=simple": {
+   "status": 402,
+   "usd": "0.272",
+   "paid_usd": "0.2448",
+   "sats": "464",
+   "err": null
+  }
+ },
+ {
+  "model": "ideogram/v4.6",
+  "resolution": "auto",
+  "catalog_usd": 0.06,
+  "base": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.2",
+   "paid_usd": "0.18",
+   "sats": "341",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.2",
+   "paid_usd": "0.18",
+   "sats": "341",
+   "err": null
+  },
+  "quality=very_low": {
+   "status": 402,
+   "usd": "0.008",
+   "paid_usd": "0.0072",
+   "sats": "14",
+   "err": null
+  },
+  "ref1+quality=very_low": {
+   "status": 402,
+   "usd": "0.008",
+   "paid_usd": "0.0072",
+   "sats": "14",
+   "err": null
+  },
+  "quality=low": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref1+quality=low": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  },
+  "quality=high": {
+   "status": 402,
+   "usd": "0.1",
+   "paid_usd": "0.09",
+   "sats": "171",
+   "err": null
+  },
+  "ref1+quality=high": {
+   "status": 402,
+   "usd": "0.6",
+   "paid_usd": "0.54",
+   "sats": "1023",
+   "err": null
+  }
+ },
+ {
+  "model": "ideogram/v4.5",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.06,
+  "base": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Use Ideogram V4.5 Edit for image inputs.'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Use Ideogram V4.5 Edit for image inputs.'}"
+  },
+  "quality=low": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref1+quality=low": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Use Ideogram V4.5 Edit for image inputs.'}"
+  },
+  "quality=high": {
+   "status": 402,
+   "usd": "0.22",
+   "paid_usd": "0.198",
+   "sats": "375",
+   "err": null
+  },
+  "ref1+quality=high": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Use Ideogram V4.5 Edit for image inputs.'}"
+  }
+ },
+ {
+  "model": "ideogram/v4.5/edit",
+  "resolution": "auto",
+  "catalog_usd": 0.06,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Ideogram V4.5 Edit requires a source image.'}"
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  },
+  "quality=very_low": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Ideogram V4.5 Edit requires a source image.'}"
+  },
+  "ref1+quality=very_low": {
+   "status": 402,
+   "usd": "0.008",
+   "paid_usd": "0.0072",
+   "sats": "14",
+   "err": null
+  },
+  "quality=low": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Ideogram V4.5 Edit requires a source image.'}"
+  },
+  "ref1+quality=low": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "quality=high": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Ideogram V4.5 Edit requires a source image.'}"
+  },
+  "ref1+quality=high": {
+   "status": 402,
+   "usd": "0.22",
+   "paid_usd": "0.198",
+   "sats": "375",
+   "err": null
+  }
+ },
+ {
+  "model": "ideogram/v4/instant",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0075004,
+  "base": {
+   "status": 402,
+   "usd": "0.0075",
+   "paid_usd": "0.00675",
+   "sats": "13",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0075",
+   "paid_usd": "0.00675",
+   "sats": "13",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0075",
+   "paid_usd": "0.00675",
+   "sats": "13",
+   "err": null
+  },
+  "expansion_model=None": {
+   "status": 402,
+   "usd": "0.0075",
+   "paid_usd": "0.00675",
+   "sats": "13",
+   "err": null
+  },
+  "ref1+expansion_model=None": {
+   "status": 402,
+   "usd": "0.0075",
+   "paid_usd": "0.00675",
+   "sats": "13",
+   "err": null
+  }
+ },
+ {
+  "model": "ideogram/v4/fast",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0104992,
+  "base": {
+   "status": 402,
+   "usd": "0.010499",
+   "paid_usd": "0.0094491",
+   "sats": "18",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.010499",
+   "paid_usd": "0.0094491",
+   "sats": "18",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.010499",
+   "paid_usd": "0.0094491",
+   "sats": "18",
+   "err": null
+  },
+  "expansion_model=None": {
+   "status": 402,
+   "usd": "0.010499",
+   "paid_usd": "0.0094491",
+   "sats": "18",
+   "err": null
+  },
+  "ref1+expansion_model=None": {
+   "status": 402,
+   "usd": "0.010499",
+   "paid_usd": "0.0094491",
+   "sats": "18",
+   "err": null
+  }
+ },
+ {
+  "model": "luma/agent/uni-1/v1",
+  "resolution": "16:9",
+  "catalog_usd": 0.042,
+  "base": {
+   "status": 402,
+   "usd": "0.042",
+   "paid_usd": "0.0378",
+   "sats": "72",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.045",
+   "paid_usd": "0.0405",
+   "sats": "77",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.045",
+   "paid_usd": "0.0405",
+   "sats": "77",
+   "err": null
+  }
+ },
+ {
+  "model": "luma/agent/uni-1/v1/max",
+  "resolution": "16:9",
+  "catalog_usd": 0.102,
+  "base": {
+   "status": 402,
+   "usd": "0.102",
+   "paid_usd": "0.0918",
+   "sats": "174",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.105",
+   "paid_usd": "0.0945",
+   "sats": "179",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.105",
+   "paid_usd": "0.0945",
+   "sats": "179",
+   "err": null
+  }
+ },
+ {
+  "model": "krea/v2/large/text-to-image",
+  "resolution": "1:1",
+  "catalog_usd": 0.06,
+  "base": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.065",
+   "paid_usd": "0.0585",
+   "sats": "111",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.065",
+   "paid_usd": "0.0585",
+   "sats": "111",
+   "err": null
+  }
+ },
+ {
+  "model": "krea/v2/medium/text-to-image",
+  "resolution": "1:1",
+  "catalog_usd": 0.03,
+  "base": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  }
+ },
+ {
+  "model": "fal-ai/krea-2/turbo",
+  "resolution": "square_hd",
+  "catalog_usd": 0.008,
+  "base": {
+   "status": 402,
+   "usd": "0.008",
+   "paid_usd": "0.0072",
+   "sats": "14",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.008",
+   "paid_usd": "0.0072",
+   "sats": "14",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.008",
+   "paid_usd": "0.0072",
+   "sats": "14",
+   "err": null
+  }
+ },
+ {
+  "model": "pruna-ai/p-image/text-to-image",
+  "resolution": "1024x1024",
+  "catalog_usd": null,
+  "base": {
+   "status": 402,
+   "usd": "0.005",
+   "paid_usd": "0.0045",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  }
+ },
+ {
+  "model": "pruna-ai/p-image/edit",
+  "resolution": "auto",
+  "catalog_usd": 0.01,
+  "base": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  }
+ },
+ {
+  "model": "pruna-ai/p-image/upscale",
+  "resolution": "4",
+  "catalog_usd": 0.005,
+  "base": {
+   "status": 402,
+   "usd": "0.005",
+   "paid_usd": "0.0045",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.005",
+   "paid_usd": "0.0045",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "pruna-ai/p-image/text-to-image-lora",
+  "resolution": "1024x1024",
+  "catalog_usd": null,
+  "base": {
+   "status": 402,
+   "usd": "0.005",
+   "paid_usd": "0.0045",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  }
+ },
+ {
+  "model": "pruna-ai/p-image/edit-lora",
+  "resolution": "auto",
+  "catalog_usd": 0.01,
+  "base": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  }
+ },
+ {
+  "model": "gpt-image-1.5",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.1666,
+  "base": {
+   "status": 402,
+   "usd": "0.05355",
+   "paid_usd": "0.048195",
+   "sats": "92",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.05355",
+   "paid_usd": "0.048195",
+   "sats": "92",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.05355",
+   "paid_usd": "0.048195",
+   "sats": "92",
+   "err": null
+  }
+ },
+ {
+  "model": "hidream-o1-image",
+  "resolution": "2048*2048",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  }
+ },
+ {
+  "model": "hidream-o1-image-dev",
+  "resolution": "2048*2048",
+  "catalog_usd": 0.02,
+  "base": {
+   "status": 402,
+   "usd": "0.02",
+   "paid_usd": "0.018",
+   "sats": "35",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.02",
+   "paid_usd": "0.018",
+   "sats": "35",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.02",
+   "paid_usd": "0.018",
+   "sats": "35",
+   "err": null
+  }
+ },
+ {
+  "model": "google/gemini-nano-banana-2.1",
+  "resolution": "1k",
+  "catalog_usd": 0.060384,
+  "base": {
+   "status": 402,
+   "usd": "0.060399",
+   "paid_usd": "0.0543591",
+   "sats": "103",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.060399",
+   "paid_usd": "0.0543591",
+   "sats": "103",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.060399",
+   "paid_usd": "0.0543591",
+   "sats": "103",
+   "err": null
+  }
+ },
+ {
+  "model": "nano-banana-2",
+  "resolution": "1k",
+  "catalog_usd": 0.08,
+  "base": {
+   "status": 402,
+   "usd": "0.08",
+   "paid_usd": "0.072",
+   "sats": "137",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.08",
+   "paid_usd": "0.072",
+   "sats": "137",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.08",
+   "paid_usd": "0.072",
+   "sats": "137",
+   "err": null
+  }
+ },
+ {
+  "model": "nano-banana-2-fast",
+  "resolution": "2k",
+  "catalog_usd": 0.045,
+  "base": {
+   "status": 402,
+   "usd": "0.045",
+   "paid_usd": "0.0405",
+   "sats": "77",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.045",
+   "paid_usd": "0.0405",
+   "sats": "77",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.045",
+   "paid_usd": "0.0405",
+   "sats": "77",
+   "err": null
+  }
+ },
+ {
+  "model": "nano-banana-pro",
+  "resolution": "1k",
+  "catalog_usd": 0.14,
+  "base": {
+   "status": 402,
+   "usd": "0.14",
+   "paid_usd": "0.126",
+   "sats": "239",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.14",
+   "paid_usd": "0.126",
+   "sats": "239",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.14",
+   "paid_usd": "0.126",
+   "sats": "239",
+   "err": null
+  }
+ },
+ {
+  "model": "nano-banana-pro-ultra",
+  "resolution": "4k",
+  "catalog_usd": 0.26,
+  "base": {
+   "status": 402,
+   "usd": "0.26",
+   "paid_usd": "0.234",
+   "sats": "444",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.26",
+   "paid_usd": "0.234",
+   "sats": "443",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.26",
+   "paid_usd": "0.234",
+   "sats": "443",
+   "err": null
+  }
+ },
+ {
+  "model": "Cropper",
+  "resolution": "auto",
+  "catalog_usd": 0,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': {'message': 'Image upload is required for cropping', 'type': 'MISSING_IMAGE'}}"
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': {'message': 'A valid output_aspect_ratio like 16:9 is required for cropping', 'type': 'MISSING_OUTPUT_ASPECT_RATIO'}}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': {'message': 'Image upload is required for cropping', 'type': 'MISSING_IMAGE'}}"
+  }
+ },
+ {
+  "model": "seedream-v4",
+  "resolution": "2048x2048",
+  "catalog_usd": 0.03,
+  "base": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  }
+ },
+ {
+  "model": "seedream-v4.5",
+  "resolution": "2048x2048",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  }
+ },
+ {
+  "model": "seedream-v4.5-sequential",
+  "resolution": "2560x1440",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  }
+ },
+ {
+  "model": "seedream-v5.0-lite",
+  "resolution": "2048x2048",
+  "catalog_usd": 0.035,
+  "base": {
+   "status": 402,
+   "usd": "0.035",
+   "paid_usd": "0.0315",
+   "sats": "60",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.035",
+   "paid_usd": "0.0315",
+   "sats": "60",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.035",
+   "paid_usd": "0.0315",
+   "sats": "60",
+   "err": null
+  }
+ },
+ {
+  "model": "seedream-v5.0-lite-sequential",
+  "resolution": "2560x1440",
+  "catalog_usd": 0.035,
+  "base": {
+   "status": 402,
+   "usd": "0.035",
+   "paid_usd": "0.0315",
+   "sats": "60",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.035",
+   "paid_usd": "0.0315",
+   "sats": "60",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.035",
+   "paid_usd": "0.0315",
+   "sats": "60",
+   "err": null
+  }
+ },
+ {
+  "model": "bytedance/seedream-v5.0-pro",
+  "resolution": "1:1",
+  "catalog_usd": 0.09,
+  "base": {
+   "status": 402,
+   "usd": "0.09",
+   "paid_usd": "0.081",
+   "sats": "154",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.09",
+   "paid_usd": "0.081",
+   "sats": "154",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.093",
+   "paid_usd": "0.0837",
+   "sats": "159",
+   "err": null
+  }
+ },
+ {
+  "model": "hunyuan-image-3",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.1,
+  "base": {
+   "status": 402,
+   "usd": "0.1",
+   "paid_usd": "0.09",
+   "sats": "171",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.1",
+   "paid_usd": "0.09",
+   "sats": "171",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.1",
+   "paid_usd": "0.09",
+   "sats": "171",
+   "err": null
+  }
+ },
+ {
+  "model": "hunyuan-image-3-instruct",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.45,
+  "base": {
+   "status": 402,
+   "usd": "0.45",
+   "paid_usd": "0.405",
+   "sats": "768",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.45",
+   "paid_usd": "0.405",
+   "sats": "767",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.45",
+   "paid_usd": "0.405",
+   "sats": "768",
+   "err": null
+  }
+ },
+ {
+  "model": "qwen-image-2512",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.025,
+  "base": {
+   "status": 402,
+   "usd": "0.025",
+   "paid_usd": "0.0225",
+   "sats": "43",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.025",
+   "paid_usd": "0.0225",
+   "sats": "43",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.025",
+   "paid_usd": "0.0225",
+   "sats": "43",
+   "err": null
+  }
+ },
+ {
+  "model": "qwen-image-2.0",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.03,
+  "base": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  }
+ },
+ {
+  "model": "qwen-image-2.0-pro",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.07,
+  "base": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  }
+ },
+ {
+  "model": "qwen-image-2.0-pro-2026-03-03",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.07,
+  "base": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  }
+ },
+ {
+  "model": "ideogram-v3-generate-transparent",
+  "resolution": "1:1",
+  "catalog_usd": 0.06,
+  "base": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  }
+ },
+ {
+  "model": "ideogram-v3-remove-text",
+  "resolution": "auto",
+  "catalog_usd": 0.09,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': {'message': 'An uploaded image is required for Ideogram V3 Remove Text.', 'type': 'invalid_request_error', 'code': 'missing_image_input'}, 'code': 'mi"
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.09",
+   "paid_usd": "0.081",
+   "sats": "154",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "wan2.7-image",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.03,
+  "base": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  }
+ },
+ {
+  "model": "wan2.7-image-pro",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.075,
+  "base": {
+   "status": 402,
+   "usd": "0.075",
+   "paid_usd": "0.0675",
+   "sats": "128",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.075",
+   "paid_usd": "0.0675",
+   "sats": "128",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.075",
+   "paid_usd": "0.0675",
+   "sats": "128",
+   "err": null
+  }
+ },
+ {
+  "model": "qwen-image-max",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.07,
+  "base": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  }
+ },
+ {
+  "model": "qwen-image-max-edit",
+  "resolution": "auto",
+  "catalog_usd": 0.07,
+  "base": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  }
+ },
+ {
+  "model": "glm-image",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.12,
+  "base": {
+   "status": 402,
+   "usd": "0.12",
+   "paid_usd": "0.108",
+   "sats": "205",
+   "err": null
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': {'message': 'This model only supports text-to-image generation. Remove image inputs or choose an image edit model.', 'type': 'invalid_request_error', "
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': {'message': 'This model only supports text-to-image generation. Remove image inputs or choose an image edit model.', 'type': 'invalid_request_error', "
+  }
+ },
+ {
+  "model": "glm-image-edit",
+  "resolution": "auto",
+  "catalog_usd": 0.204,
+  "base": {
+   "status": 402,
+   "usd": "0.204",
+   "paid_usd": "0.1836",
+   "sats": "348",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.204",
+   "paid_usd": "0.1836",
+   "sats": "348",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.204",
+   "paid_usd": "0.1836",
+   "sats": "348",
+   "err": null
+  }
+ },
+ {
+  "model": "nano-banana",
+  "resolution": "auto",
+  "catalog_usd": 0.039,
+  "base": {
+   "status": 402,
+   "usd": "0.039",
+   "paid_usd": "0.0351",
+   "sats": "67",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.039",
+   "paid_usd": "0.0351",
+   "sats": "67",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.039",
+   "paid_usd": "0.0351",
+   "sats": "67",
+   "err": null
+  }
+ },
+ {
+  "model": "nano-banana-edit",
+  "resolution": "auto",
+  "catalog_usd": 0.039,
+  "base": {
+   "status": 402,
+   "usd": "0.039",
+   "paid_usd": "0.0351",
+   "sats": "67",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.039",
+   "paid_usd": "0.0351",
+   "sats": "67",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.039",
+   "paid_usd": "0.0351",
+   "sats": "67",
+   "err": null
+  }
+ },
+ {
+  "model": "qwen-image-2.1-pro",
+  "resolution": "2048x2048",
+  "catalog_usd": 0.075,
+  "base": {
+   "status": 402,
+   "usd": "0.075",
+   "paid_usd": "0.0675",
+   "sats": "128",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.075",
+   "paid_usd": "0.0675",
+   "sats": "128",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.075",
+   "paid_usd": "0.0675",
+   "sats": "128",
+   "err": null
+  },
+  "promptExtendMode=agent": {
+   "status": 402,
+   "usd": "0.075",
+   "paid_usd": "0.0675",
+   "sats": "128",
+   "err": null
+  },
+  "ref1+promptExtendMode=agent": {
+   "status": 402,
+   "usd": "0.075",
+   "paid_usd": "0.0675",
+   "sats": "128",
+   "err": null
+  }
+ },
+ {
+  "model": "riverflow-2-fast",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.03,
+  "base": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  }
+ },
+ {
+  "model": "ideogram:4@0",
+  "resolution": "2048x2048",
+  "catalog_usd": 0.06,
+  "base": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  }
+ },
+ {
+  "model": "prunaai:1@1",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.005,
+  "base": {
+   "status": 402,
+   "usd": "0.005",
+   "paid_usd": "0.0045",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.005",
+   "paid_usd": "0.0045",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.005",
+   "paid_usd": "0.0045",
+   "sats": "9",
+   "err": null
+  }
+ },
+ {
+  "model": "gpt-image-1",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.2839,
+  "base": {
+   "status": 402,
+   "usd": "0.0714",
+   "paid_usd": "0.06426",
+   "sats": "122",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0714",
+   "paid_usd": "0.06426",
+   "sats": "122",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0714",
+   "paid_usd": "0.06426",
+   "sats": "122",
+   "err": null
+  }
+ },
+ {
+  "model": "microsoft/mai-image-2.5/text-to-image",
+  "resolution": "auto",
+  "catalog_usd": 0.05,
+  "base": {
+   "status": 402,
+   "usd": "0.0503",
+   "paid_usd": "0.04527",
+   "sats": "86",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0585",
+   "paid_usd": "0.05265",
+   "sats": "100",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "gpt-image-2",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.06551,
+  "base": {
+   "status": 402,
+   "usd": "0.06551",
+   "paid_usd": "0.058959",
+   "sats": "112",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.07751",
+   "paid_usd": "0.069759",
+   "sats": "133",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.08951",
+   "paid_usd": "0.080559",
+   "sats": "153",
+   "err": null
+  }
+ },
+ {
+  "model": "riverflow-2.0-pro",
+  "resolution": "1k",
+  "catalog_usd": 0.15,
+  "base": {
+   "status": 402,
+   "usd": "0.15",
+   "paid_usd": "0.135",
+   "sats": "256",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.15",
+   "paid_usd": "0.135",
+   "sats": "256",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.15",
+   "paid_usd": "0.135",
+   "sats": "256",
+   "err": null
+  }
+ },
+ {
+  "model": "wavespeed-ai/vosr2/image",
+  "resolution": "4k",
+  "catalog_usd": 0.01,
+  "base": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "seedvr2-image",
+  "resolution": "4k",
+  "catalog_usd": 0.01,
+  "base": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "upscale_mode=factor": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref1+upscale_mode=factor": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "upscale_mode=megapixels": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref1+upscale_mode=megapixels": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "upscale_factor=1.5": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref1+upscale_factor=1.5": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "upscale_factor=3": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref1+upscale_factor=3": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "upscale_factor=4": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref1+upscale_factor=4": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "upscale_factor=6": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref1+upscale_factor=6": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "upscale_factor=8": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref1+upscale_factor=8": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  }
+ },
+ {
+  "model": "clarity-ai-crystal-upscaler",
+  "resolution": "auto",
+  "catalog_usd": 0.05,
+  "base": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  }
+ },
+ {
+  "model": "clarity-ai-pro-upscaler",
+  "resolution": "auto",
+  "catalog_usd": 0.12,
+  "base": {
+   "status": 402,
+   "usd": "0.12",
+   "paid_usd": "0.108",
+   "sats": "205",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.12",
+   "paid_usd": "0.108",
+   "sats": "205",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.12",
+   "paid_usd": "0.108",
+   "sats": "205",
+   "err": null
+  }
+ },
+ {
+  "model": "clarity-ai-flux-upscaler",
+  "resolution": "auto",
+  "catalog_usd": 0.2,
+  "base": {
+   "status": 402,
+   "usd": "0.2",
+   "paid_usd": "0.18",
+   "sats": "341",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.2",
+   "paid_usd": "0.18",
+   "sats": "341",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.2",
+   "paid_usd": "0.18",
+   "sats": "341",
+   "err": null
+  }
+ },
+ {
+  "model": "clarity-ai-creative-upscaler",
+  "resolution": "auto",
+  "catalog_usd": 0.05,
+  "base": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  }
+ },
+ {
+  "model": "nano-banana-pro-edit",
+  "resolution": "1k",
+  "catalog_usd": 0.14,
+  "base": {
+   "status": 402,
+   "usd": "0.14",
+   "paid_usd": "0.126",
+   "sats": "239",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.14",
+   "paid_usd": "0.126",
+   "sats": "239",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.14",
+   "paid_usd": "0.126",
+   "sats": "239",
+   "err": null
+  }
+ },
+ {
+  "model": "nano-banana-pro-edit-ultra",
+  "resolution": "4k",
+  "catalog_usd": 0.26,
+  "base": {
+   "status": 402,
+   "usd": "0.26",
+   "paid_usd": "0.234",
+   "sats": "443",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.26",
+   "paid_usd": "0.234",
+   "sats": "444",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.26",
+   "paid_usd": "0.234",
+   "sats": "443",
+   "err": null
+  }
+ },
+ {
+  "model": "wavespeed-ai/minimax-h3/text-to-image",
+  "resolution": "1k",
+  "catalog_usd": 0.02,
+  "base": {
+   "status": 402,
+   "usd": "0.02",
+   "paid_usd": "0.018",
+   "sats": "35",
+   "err": null
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Use MiniMax H3 Image Edit for requests with reference images.', 'code': 'INVALID_IMAGE_INPUT'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Use MiniMax H3 Image Edit for requests with reference images.', 'code': 'INVALID_IMAGE_INPUT'}"
+  }
+ },
+ {
+  "model": "wavespeed-ai/minimax-h3/image-edit",
+  "resolution": "1k",
+  "catalog_usd": 0.03,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'MiniMax H3 Image Edit requires 1 to 9 reference images.', 'code': 'INVALID_IMAGE_INPUT'}"
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.035",
+   "paid_usd": "0.0315",
+   "sats": "60",
+   "err": null
+  }
+ },
+ {
+  "model": "minimax-image-01",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.005,
+  "base": {
+   "status": 402,
+   "usd": "0.005",
+   "paid_usd": "0.0045",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.005",
+   "paid_usd": "0.0045",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.005",
+   "paid_usd": "0.0045",
+   "sats": "9",
+   "err": null
+  }
+ },
+ {
+  "model": "bria-fibo",
+  "resolution": "1:1",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "bria-fibo-edit",
+  "resolution": "auto",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "bria/fibo-generate-1.5/text-to-image",
+  "resolution": "1mp",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  }
+ },
+ {
+  "model": "bria/fibo-2",
+  "resolution": "auto",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "fibo2_mode=generate": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1+fibo2_mode=generate": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Use Inspiration for a visual reference, or Edit to change an existing image.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  },
+  "fibo2_mode=edit": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Editing requires one to four source/reference images.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  },
+  "ref1+fibo2_mode=edit": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "fibo2_mode=inspire": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Inspiration requires exactly one image.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  },
+  "ref1+fibo2_mode=inspire": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-pro/v1/erase",
+  "resolution": "auto",
+  "catalog_usd": 0.05,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'FLUX.1 Pro Erase requires exactly one source image.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'FLUX.1 Pro Erase uses a mask and does not accept text prompts.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'FLUX.1 Pro Erase requires exactly one source image.', 'code': 'INVALID_IMAGE_PARAMETER'}"
+  }
+ },
+ {
+  "model": "bria/remove-background-guided",
+  "resolution": "auto",
+  "catalog_usd": 0.03,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Bria Guided Background Removal requires exactly one input image.', 'code': 'invalid_request_error'}"
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Bria Guided Background Removal requires exactly one input image.', 'code': 'invalid_request_error'}"
+  }
+ },
+ {
+  "model": "bria/product-holding",
+  "resolution": "auto",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  }
+ },
+ {
+  "model": "bria/virtual-try-on",
+  "resolution": "auto",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-2-turbo",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.048",
+   "paid_usd": "0.0432",
+   "sats": "82",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.056",
+   "paid_usd": "0.0504",
+   "sats": "96",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-2-turbo-image-to-image",
+  "resolution": "auto",
+  "catalog_usd": 0.048,
+  "base": {
+   "status": 402,
+   "usd": "0.048",
+   "paid_usd": "0.0432",
+   "sats": "82",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.048",
+   "paid_usd": "0.0432",
+   "sats": "82",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.056",
+   "paid_usd": "0.0504",
+   "sats": "96",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-2-flash",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.025,
+  "base": {
+   "status": 402,
+   "usd": "0.025",
+   "paid_usd": "0.0225",
+   "sats": "43",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.025",
+   "paid_usd": "0.0225",
+   "sats": "43",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.025",
+   "paid_usd": "0.0225",
+   "sats": "43",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-2-flash-image-to-image",
+  "resolution": "auto",
+  "catalog_usd": 0.0221,
+  "base": {
+   "status": 402,
+   "usd": "0.0221",
+   "paid_usd": "0.01989",
+   "sats": "38",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0221",
+   "paid_usd": "0.01989",
+   "sats": "38",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0221",
+   "paid_usd": "0.01989",
+   "sats": "38",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-2-klein-4b",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.0102,
+  "base": {
+   "status": 402,
+   "usd": "0.0102",
+   "paid_usd": "0.00918",
+   "sats": "18",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.012",
+   "paid_usd": "0.0108",
+   "sats": "21",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.012",
+   "paid_usd": "0.0108",
+   "sats": "21",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-2-klein-9b",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.01,
+  "base": {
+   "status": 402,
+   "usd": "0.01",
+   "paid_usd": "0.009",
+   "sats": "18",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.016",
+   "paid_usd": "0.0144",
+   "sats": "28",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.016",
+   "paid_usd": "0.0144",
+   "sats": "28",
+   "err": null
+  }
+ },
+ {
+  "model": "midjourney/text-to-image",
+  "resolution": "1:1",
+  "catalog_usd": 0.1,
+  "base": {
+   "status": 402,
+   "usd": "0.1",
+   "paid_usd": "0.09",
+   "sats": "171",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.1",
+   "paid_usd": "0.09",
+   "sats": "171",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.1",
+   "paid_usd": "0.09",
+   "sats": "171",
+   "err": null
+  },
+  "quality=4": {
+   "status": 402,
+   "usd": "0.1",
+   "paid_usd": "0.09",
+   "sats": "171",
+   "err": null
+  },
+  "ref1+quality=4": {
+   "status": 402,
+   "usd": "0.1",
+   "paid_usd": "0.09",
+   "sats": "171",
+   "err": null
+  }
+ },
+ {
+  "model": "wavespeed-ai/krea-v2/turbo",
+  "resolution": "1k",
+  "catalog_usd": 0.012,
+  "base": {
+   "status": 402,
+   "usd": "0.012",
+   "paid_usd": "0.0108",
+   "sats": "21",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.012",
+   "paid_usd": "0.0108",
+   "sats": "21",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "wavespeed-ai/krea-v2/turbo-lora",
+  "resolution": "1k",
+  "catalog_usd": 0.018,
+  "base": {
+   "status": 402,
+   "usd": "0.018",
+   "paid_usd": "0.0162",
+   "sats": "31",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.018",
+   "paid_usd": "0.0162",
+   "sats": "31",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "wavespeed-ai/krea-v2-large/text-to-image",
+  "resolution": "1:1",
+  "catalog_usd": 0.06,
+  "base": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.065",
+   "paid_usd": "0.0585",
+   "sats": "111",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.065",
+   "paid_usd": "0.0585",
+   "sats": "111",
+   "err": null
+  }
+ },
+ {
+  "model": "wavespeed-ai/krea-v2-medium/text-to-image",
+  "resolution": "1:1",
+  "catalog_usd": 0.03,
+  "base": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  }
+ },
+ {
+  "model": "wavespeed-ai/krea-v2-medium-turbo/text-to-image",
+  "resolution": "1:1",
+  "catalog_usd": 0.015,
+  "base": {
+   "status": 402,
+   "usd": "0.015",
+   "paid_usd": "0.0135",
+   "sats": "26",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0175",
+   "paid_usd": "0.01575",
+   "sats": "30",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0175",
+   "paid_usd": "0.01575",
+   "sats": "30",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-2-dev",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.0204,
+  "base": {
+   "status": 402,
+   "usd": "0.0204",
+   "paid_usd": "0.01836",
+   "sats": "35",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0204",
+   "paid_usd": "0.01836",
+   "sats": "35",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0204",
+   "paid_usd": "0.01836",
+   "sats": "35",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-2-dev-image-to-image",
+  "resolution": "auto",
+  "catalog_usd": 0.024,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': {'message': 'An uploaded image is required for FLUX.2 [dev] image-to-image.', 'type': 'invalid_request_error', 'code': 'missing_image_input'}, 'code':"
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.024",
+   "paid_usd": "0.0216",
+   "sats": "41",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.024",
+   "paid_usd": "0.0216",
+   "sats": "41",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-2-dev-lora",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.030599999999999995,
+  "base": {
+   "status": 402,
+   "usd": "0.0306",
+   "paid_usd": "0.02754",
+   "sats": "53",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0306",
+   "paid_usd": "0.02754",
+   "sats": "53",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0306",
+   "paid_usd": "0.02754",
+   "sats": "53",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-2-dev-lora-image-to-image",
+  "resolution": "auto",
+  "catalog_usd": 0.051,
+  "base": {
+   "status": 402,
+   "usd": "0.051",
+   "paid_usd": "0.0459",
+   "sats": "87",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.051",
+   "paid_usd": "0.0459",
+   "sats": "87",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.051",
+   "paid_usd": "0.0459",
+   "sats": "87",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-2-flex",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.06,
+  "base": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.12",
+   "paid_usd": "0.108",
+   "sats": "205",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.12",
+   "paid_usd": "0.108",
+   "sats": "205",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-2-flex-image-to-image",
+  "resolution": "auto",
+  "catalog_usd": 0.12,
+  "base": {
+   "status": 402,
+   "usd": "0.12",
+   "paid_usd": "0.108",
+   "sats": "205",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.12",
+   "paid_usd": "0.108",
+   "sats": "205",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.12",
+   "paid_usd": "0.108",
+   "sats": "205",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-2-pro",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.051,
+  "base": {
+   "status": 402,
+   "usd": "0.051",
+   "paid_usd": "0.0459",
+   "sats": "87",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.051",
+   "paid_usd": "0.0459",
+   "sats": "87",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.051",
+   "paid_usd": "0.0459",
+   "sats": "87",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-2-pro-image-to-image",
+  "resolution": "auto",
+  "catalog_usd": 0.06,
+  "base": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-2-max",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.07,
+  "base": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-2-max-image-to-image",
+  "resolution": "auto",
+  "catalog_usd": 0.07,
+  "base": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  }
+ },
+ {
+  "model": "z-image-base",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.017,
+  "base": {
+   "status": 402,
+   "usd": "0.017",
+   "paid_usd": "0.0153",
+   "sats": "29",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.017",
+   "paid_usd": "0.0153",
+   "sats": "29",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "z-image-turbo",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.011899999999999999,
+  "base": {
+   "status": 402,
+   "usd": "0.0119",
+   "paid_usd": "0.01071",
+   "sats": "21",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0119",
+   "paid_usd": "0.01071",
+   "sats": "21",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0119",
+   "paid_usd": "0.01071",
+   "sats": "21",
+   "err": null
+  }
+ },
+ {
+  "model": "z-image-turbo-lora",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.017,
+  "base": {
+   "status": 402,
+   "usd": "0.017",
+   "paid_usd": "0.0153",
+   "sats": "29",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.017",
+   "paid_usd": "0.0153",
+   "sats": "29",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.017",
+   "paid_usd": "0.0153",
+   "sats": "29",
+   "err": null
+  }
+ },
+ {
+  "model": "z-image-turbo-image-to-image",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.0085,
+  "base": {
+   "status": 402,
+   "usd": "0.0085",
+   "paid_usd": "0.00765",
+   "sats": "15",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0085",
+   "paid_usd": "0.00765",
+   "sats": "15",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0085",
+   "paid_usd": "0.00765",
+   "sats": "15",
+   "err": null
+  }
+ },
+ {
+  "model": "kling-image-o1",
+  "resolution": "1k",
+  "catalog_usd": 0.051,
+  "base": {
+   "status": 402,
+   "usd": "0.051",
+   "paid_usd": "0.0459",
+   "sats": "87",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.051",
+   "paid_usd": "0.0459",
+   "sats": "87",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.051",
+   "paid_usd": "0.0459",
+   "sats": "87",
+   "err": null
+  }
+ },
+ {
+  "model": "vidu-q2",
+  "resolution": "1080p",
+  "catalog_usd": 0.03,
+  "base": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  }
+ },
+ {
+  "model": "vidu-q2-reference",
+  "resolution": "1080p",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  }
+ },
+ {
+  "model": "longcat-image",
+  "resolution": "1024*1024",
+  "catalog_usd": 0.15,
+  "base": {
+   "status": 402,
+   "usd": "0.15",
+   "paid_usd": "0.135",
+   "sats": "256",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.15",
+   "paid_usd": "0.135",
+   "sats": "256",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.15",
+   "paid_usd": "0.135",
+   "sats": "256",
+   "err": null
+  }
+ },
+ {
+  "model": "longcat-image-edit",
+  "resolution": "auto",
+  "catalog_usd": 0.15,
+  "base": {
+   "status": 402,
+   "usd": "0.15",
+   "paid_usd": "0.135",
+   "sats": "256",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.15",
+   "paid_usd": "0.135",
+   "sats": "256",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.15",
+   "paid_usd": "0.135",
+   "sats": "256",
+   "err": null
+  }
+ },
+ {
+  "model": "grok-2-image",
+  "resolution": "default",
+  "catalog_usd": 0.07,
+  "base": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  }
+ },
+ {
+  "model": "wan-2.6-image-edit",
+  "resolution": "auto",
+  "catalog_usd": 0.035,
+  "base": {
+   "status": 402,
+   "usd": "0.035",
+   "paid_usd": "0.0315",
+   "sats": "60",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.035",
+   "paid_usd": "0.0315",
+   "sats": "60",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.035",
+   "paid_usd": "0.0315",
+   "sats": "60",
+   "err": null
+  }
+ },
+ {
+  "model": "black-forest-labs/flux-3/text-to-image",
+  "resolution": "1k",
+  "catalog_usd": 0.05,
+  "base": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Your input image is too small (64x64). Use an image at least 256x256 pixels.', 'code': 'IMAGE_INPUT_TOO_SMALL', 'type': 'IMAGE_INPUT_TOO_SMALL'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Your input image is too small (64x64). Use an image at least 256x256 pixels.', 'code': 'IMAGE_INPUT_TOO_SMALL', 'type': 'IMAGE_INPUT_TOO_SMALL'}"
+  }
+ },
+ {
+  "model": "meta/muse-image/text-to-image",
+  "resolution": "1:1",
+  "catalog_usd": 0.011,
+  "base": {
+   "status": 402,
+   "usd": "0.011",
+   "paid_usd": "0.0099",
+   "sats": "19",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.011",
+   "paid_usd": "0.0099",
+   "sats": "19",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.011",
+   "paid_usd": "0.0099",
+   "sats": "19",
+   "err": null
+  }
+ },
+ {
+  "model": "bytedance/seedream-v5.0-flash",
+  "resolution": "2k",
+  "catalog_usd": 0.027000000000000003,
+  "base": {
+   "status": 402,
+   "usd": "0.027",
+   "paid_usd": "0.0243",
+   "sats": "47",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.027",
+   "paid_usd": "0.0243",
+   "sats": "46",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.027",
+   "paid_usd": "0.0243",
+   "sats": "47",
+   "err": null
+  }
+ },
+ {
+  "model": "bytedance/seedream/v5/flash/layerize",
+  "resolution": "auto",
+  "catalog_usd": 0.027000000000000003,
+  "base": {
+   "status": 402,
+   "usd": "0.027",
+   "paid_usd": "0.0243",
+   "sats": "46",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.027",
+   "paid_usd": "0.0243",
+   "sats": "47",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "seedream-v3",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  }
+ },
+ {
+  "model": "qwen-image",
+  "resolution": "auto",
+  "catalog_usd": 0.02,
+  "base": {
+   "status": 402,
+   "usd": "0.02",
+   "paid_usd": "0.018",
+   "sats": "35",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  }
+ },
+ {
+  "model": "qwen-image-3",
+  "resolution": "1k",
+  "catalog_usd": 0.03,
+  "base": {
+   "status": 402,
+   "usd": "0.03",
+   "paid_usd": "0.027",
+   "sats": "52",
+   "err": null
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Your input image is too small (64x64). Use an image at least 384x384 pixels.', 'code': 'IMAGE_INPUT_TOO_SMALL', 'type': 'IMAGE_INPUT_TOO_SMALL'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Your input image is too small (64x64). Use an image at least 384x384 pixels.', 'code': 'IMAGE_INPUT_TOO_SMALL', 'type': 'IMAGE_INPUT_TOO_SMALL'}"
+  }
+ },
+ {
+  "model": "qwen-image-3-pro",
+  "resolution": "1k",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Your input image is too small (64x64). Use an image at least 384x384 pixels.', 'code': 'IMAGE_INPUT_TOO_SMALL', 'type': 'IMAGE_INPUT_TOO_SMALL'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Your input image is too small (64x64). Use an image at least 384x384 pixels.', 'code': 'IMAGE_INPUT_TOO_SMALL', 'type': 'IMAGE_INPUT_TOO_SMALL'}"
+  }
+ },
+ {
+  "model": "ernie-image",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.010486,
+  "base": {
+   "status": 402,
+   "usd": "0.010486",
+   "paid_usd": "0.0094374",
+   "sats": "18",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.010486",
+   "paid_usd": "0.0094374",
+   "sats": "18",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.010486",
+   "paid_usd": "0.0094374",
+   "sats": "18",
+   "err": null
+  }
+ },
+ {
+  "model": "ernie-image/turbo",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.010486,
+  "base": {
+   "status": 402,
+   "usd": "0.010486",
+   "paid_usd": "0.0094374",
+   "sats": "18",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.010486",
+   "paid_usd": "0.0094374",
+   "sats": "18",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.010486",
+   "paid_usd": "0.0094374",
+   "sats": "18",
+   "err": null
+  }
+ },
+ {
+  "model": "fal-ai/sensenova-u1-infographic",
+  "resolution": "16:9",
+  "catalog_usd": 0.05,
+  "base": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  }
+ },
+ {
+  "model": "runwayml-gen4-image",
+  "resolution": "1080p",
+  "catalog_usd": 0.1,
+  "base": {
+   "status": 402,
+   "usd": "0.1",
+   "paid_usd": "0.09",
+   "sats": "171",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.1",
+   "paid_usd": "0.09",
+   "sats": "171",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.1",
+   "paid_usd": "0.09",
+   "sats": "171",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-kontext",
+  "resolution": "auto",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  }
+ },
+ {
+  "model": "hidream",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.015299999999999998,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  }
+ },
+ {
+  "model": "runware:106@1",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.034,
+  "base": {
+   "status": 402,
+   "usd": "0.034",
+   "paid_usd": "0.0306",
+   "sats": "58",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.034",
+   "paid_usd": "0.0306",
+   "sats": "58",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.034",
+   "paid_usd": "0.0306",
+   "sats": "58",
+   "err": null
+  }
+ },
+ {
+  "model": "runware:107@1",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.011899999999999999,
+  "base": {
+   "status": 402,
+   "usd": "0.0119",
+   "paid_usd": "0.01071",
+   "sats": "21",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0119",
+   "paid_usd": "0.01071",
+   "sats": "21",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0119",
+   "paid_usd": "0.01071",
+   "sats": "21",
+   "err": null
+  }
+ },
+ {
+  "model": "Upscaler",
+  "resolution": null,
+  "catalog_usd": null,
+  "base": {
+   "status": 402,
+   "usd": "0.005",
+   "paid_usd": "0.0045",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.005",
+   "paid_usd": "0.0045",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.005",
+   "paid_usd": "0.0045",
+   "sats": "9",
+   "err": null
+  }
+ },
+ {
+  "model": "recraft-v3-svg-edit",
+  "resolution": "auto",
+  "catalog_usd": 0.08,
+  "base": {
+   "status": 402,
+   "usd": "0.08",
+   "paid_usd": "0.072",
+   "sats": "137",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.08",
+   "paid_usd": "0.072",
+   "sats": "137",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "recraft-v3",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.03999998,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  }
+ },
+ {
+  "model": "recraft-v4",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.03999998,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  }
+ },
+ {
+  "model": "recraft-v4-pro",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.24999995999999997,
+  "base": {
+   "status": 402,
+   "usd": "0.25",
+   "paid_usd": "0.225",
+   "sats": "427",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.25",
+   "paid_usd": "0.225",
+   "sats": "426",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.25",
+   "paid_usd": "0.225",
+   "sats": "427",
+   "err": null
+  }
+ },
+ {
+  "model": "recraft-ai/recraft-v4.1-flash/text-to-image",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.008,
+  "base": {
+   "status": 402,
+   "usd": "0.008",
+   "paid_usd": "0.0072",
+   "sats": "14",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.008",
+   "paid_usd": "0.0072",
+   "sats": "14",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.008",
+   "paid_usd": "0.0072",
+   "sats": "14",
+   "err": null
+  }
+ },
+ {
+  "model": "recraft-ai/recraft-v4-style-pro/text-to-image",
+  "resolution": "2048x2048",
+  "catalog_usd": 0.11,
+  "base": {
+   "status": 402,
+   "usd": "0.11",
+   "paid_usd": "0.099",
+   "sats": "188",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.1155",
+   "paid_usd": "0.10395",
+   "sats": "197",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.1155",
+   "paid_usd": "0.10395",
+   "sats": "197",
+   "err": null
+  }
+ },
+ {
+  "model": "recraft-ai/recraft-v4-style-pro/text-to-vector",
+  "resolution": "2048x2048",
+  "catalog_usd": 0.132,
+  "base": {
+   "status": 402,
+   "usd": "0.132",
+   "paid_usd": "0.1188",
+   "sats": "225",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.1375",
+   "paid_usd": "0.12375",
+   "sats": "235",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.1375",
+   "paid_usd": "0.12375",
+   "sats": "235",
+   "err": null
+  }
+ },
+ {
+  "model": "recraft-ai/recraft-v4-style/text-to-image",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0385,
+  "base": {
+   "status": 402,
+   "usd": "0.0385",
+   "paid_usd": "0.03465",
+   "sats": "66",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.044",
+   "paid_usd": "0.0396",
+   "sats": "75",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.044",
+   "paid_usd": "0.0396",
+   "sats": "75",
+   "err": null
+  }
+ },
+ {
+  "model": "recraft-ai/recraft-v4-style/text-to-vector",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.055,
+  "base": {
+   "status": 402,
+   "usd": "0.055",
+   "paid_usd": "0.0495",
+   "sats": "94",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0605",
+   "paid_usd": "0.05445",
+   "sats": "104",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0605",
+   "paid_usd": "0.05445",
+   "sats": "104",
+   "err": null
+  }
+ },
+ {
+  "model": "recraft-ai/recraft-v4.1-pro/text-to-image",
+  "resolution": "2048x2048",
+  "catalog_usd": 0.25,
+  "base": {
+   "status": 402,
+   "usd": "0.25",
+   "paid_usd": "0.225",
+   "sats": "426",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.25",
+   "paid_usd": "0.225",
+   "sats": "427",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.25",
+   "paid_usd": "0.225",
+   "sats": "427",
+   "err": null
+  }
+ },
+ {
+  "model": "recraft-ai/recraft-v4.1-pro/text-to-vector",
+  "resolution": "2048x2048",
+  "catalog_usd": 0.3,
+  "base": {
+   "status": 402,
+   "usd": "0.3",
+   "paid_usd": "0.27",
+   "sats": "512",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.3",
+   "paid_usd": "0.27",
+   "sats": "512",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.3",
+   "paid_usd": "0.27",
+   "sats": "512",
+   "err": null
+  }
+ },
+ {
+  "model": "recraft-ai/recraft-v4.1/text-to-image",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  }
+ },
+ {
+  "model": "recraft-ai/recraft-v4.1/text-to-vector",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.08,
+  "base": {
+   "status": 402,
+   "usd": "0.08",
+   "paid_usd": "0.072",
+   "sats": "137",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.08",
+   "paid_usd": "0.072",
+   "sats": "137",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.08",
+   "paid_usd": "0.072",
+   "sats": "137",
+   "err": null
+  }
+ },
+ {
+  "model": "recraft-ai/recraft-v4.1-pro/text-to-image-utility",
+  "resolution": "2048x2048",
+  "catalog_usd": 0.25,
+  "base": {
+   "status": 402,
+   "usd": "0.25",
+   "paid_usd": "0.225",
+   "sats": "427",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.25",
+   "paid_usd": "0.225",
+   "sats": "426",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.25",
+   "paid_usd": "0.225",
+   "sats": "426",
+   "err": null
+  }
+ },
+ {
+  "model": "recraft-ai/recraft-v4.1/text-to-image-utility",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  }
+ },
+ {
+  "model": "gemini-flash-edit",
+  "resolution": "auto",
+  "catalog_usd": 0.02,
+  "base": {
+   "status": 402,
+   "usd": "0.02",
+   "paid_usd": "0.018",
+   "sats": "35",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.02",
+   "paid_usd": "0.018",
+   "sats": "35",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.02",
+   "paid_usd": "0.018",
+   "sats": "35",
+   "err": null
+  }
+ },
+ {
+  "model": "SDXL-ArliMix-v1",
+  "resolution": "1408x1408",
+  "catalog_usd": 0.0085,
+  "base": {
+   "status": 402,
+   "usd": "0.0085",
+   "paid_usd": "0.00765",
+   "sats": "15",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0085",
+   "paid_usd": "0.00765",
+   "sats": "15",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0085",
+   "paid_usd": "0.00765",
+   "sats": "15",
+   "err": null
+  }
+ },
+ {
+  "model": "bagel",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.17,
+  "base": {
+   "status": 402,
+   "usd": "0.17",
+   "paid_usd": "0.153",
+   "sats": "290",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.17",
+   "paid_usd": "0.153",
+   "sats": "290",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.17",
+   "paid_usd": "0.153",
+   "sats": "290",
+   "err": null
+  }
+ },
+ {
+  "model": "grok-imagine-image",
+  "resolution": "1:1",
+  "catalog_usd": 0.02,
+  "base": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  }
+ },
+ {
+  "model": "xai/grok-imagine-image/quality/text-to-image",
+  "resolution": "1:1",
+  "catalog_usd": null,
+  "base": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Grok Imagine Image Quality text-to-image does not accept input images. Use the quality edit model for image edits.'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Grok Imagine Image Quality text-to-image does not accept input images. Use the quality edit model for image edits.'}"
+  }
+ },
+ {
+  "model": "xai/grok-imagine-image/quality/edit",
+  "resolution": "auto",
+  "catalog_usd": null,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Grok Imagine Image Quality Edit requires at least one input image.'}"
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "xai/grok-imagine-image/v2.0/text-to-image",
+  "resolution": "1:1",
+  "catalog_usd": null,
+  "base": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Grok Imagine Image 2.0 text-to-image does not accept input images. Use the 2.0 edit model for image edits.'}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Grok Imagine Image 2.0 text-to-image does not accept input images. Use the 2.0 edit model for image edits.'}"
+  },
+  "quality=low": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1+quality=low": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Grok Imagine Image 2.0 text-to-image does not accept input images. Use the 2.0 edit model for image edits.'}"
+  }
+ },
+ {
+  "model": "xai/grok-imagine-image/v2.0/edit",
+  "resolution": "auto",
+  "catalog_usd": null,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Grok Imagine Image 2.0 Edit requires at least one input image.'}"
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.07",
+   "paid_usd": "0.063",
+   "sats": "120",
+   "err": null
+  },
+  "quality=low": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Grok Imagine Image 2.0 Edit requires at least one input image.'}"
+  },
+  "ref1+quality=low": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  }
+ },
+ {
+  "model": "imagineart/imagineart-2.0-edit-preview/image-to-image",
+  "resolution": "auto",
+  "catalog_usd": 0.05,
+  "base": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.05",
+   "paid_usd": "0.045",
+   "sats": "86",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.057",
+   "paid_usd": "0.0513",
+   "sats": "98",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-lora/inpainting",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.059500000000000004,
+  "base": {
+   "status": 402,
+   "usd": "0.0595",
+   "paid_usd": "0.05355",
+   "sats": "102",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0595",
+   "paid_usd": "0.05355",
+   "sats": "102",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0595",
+   "paid_usd": "0.05355",
+   "sats": "102",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-pro/v1.1-ultra",
+  "resolution": "2048x2048",
+  "catalog_usd": 0.06,
+  "base": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  }
+ },
+ {
+  "model": "ghiblify",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.068,
+  "base": {
+   "status": 402,
+   "usd": "0.068",
+   "paid_usd": "0.0612",
+   "sats": "116",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.068",
+   "paid_usd": "0.0612",
+   "sats": "116",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.068",
+   "paid_usd": "0.0612",
+   "sats": "116",
+   "err": null
+  }
+ },
+ {
+  "model": "background-remover",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.051,
+  "base": {
+   "status": 402,
+   "usd": "0.051",
+   "paid_usd": "0.0459",
+   "sats": "87",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.051",
+   "paid_usd": "0.0459",
+   "sats": "87",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.051",
+   "paid_usd": "0.0459",
+   "sats": "87",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-pro/v1/vto",
+  "resolution": "auto",
+  "catalog_usd": 0.05750000000000001,
+  "base": {
+   "status": 402,
+   "usd": "0.0575",
+   "paid_usd": "0.05175",
+   "sats": "99",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0575",
+   "paid_usd": "0.05175",
+   "sats": "99",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0575",
+   "paid_usd": "0.05175",
+   "sats": "99",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-pro/v1.1",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.04,
+  "base": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.04",
+   "paid_usd": "0.036",
+   "sats": "69",
+   "err": null
+  }
+ },
+ {
+  "model": "chroma",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0255,
+  "base": {
+   "status": 402,
+   "usd": "0.0255",
+   "paid_usd": "0.02295",
+   "sats": "44",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0255",
+   "paid_usd": "0.02295",
+   "sats": "44",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0255",
+   "paid_usd": "0.02295",
+   "sats": "44",
+   "err": null
+  }
+ },
+ {
+  "model": "ideogram-ai/ideogram-v2",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.136,
+  "base": {
+   "status": 402,
+   "usd": "0.136",
+   "paid_usd": "0.1224",
+   "sats": "232",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.136",
+   "paid_usd": "0.1224",
+   "sats": "232",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.136",
+   "paid_usd": "0.1224",
+   "sats": "232",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-lora",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.059500000000000004,
+  "base": {
+   "status": 402,
+   "usd": "0.0595",
+   "paid_usd": "0.05355",
+   "sats": "102",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0595",
+   "paid_usd": "0.05355",
+   "sats": "102",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0595",
+   "paid_usd": "0.05355",
+   "sats": "102",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-lightning",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0102,
+  "base": {
+   "status": 402,
+   "usd": "0.010695",
+   "paid_usd": "0.0096255",
+   "sats": "19",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.010695",
+   "paid_usd": "0.0096255",
+   "sats": "19",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.010695",
+   "paid_usd": "0.0096255",
+   "sats": "19",
+   "err": null
+  }
+ },
+ {
+  "model": "stable-diffusion-v35-large",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.1105,
+  "base": {
+   "status": 402,
+   "usd": "0.1105",
+   "paid_usd": "0.09945",
+   "sats": "189",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.1105",
+   "paid_usd": "0.09945",
+   "sats": "189",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.1105",
+   "paid_usd": "0.09945",
+   "sats": "189",
+   "err": null
+  }
+ },
+ {
+  "model": "ideogram-ai/ideogram-v2-turbo",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.085,
+  "base": {
+   "status": 402,
+   "usd": "0.085",
+   "paid_usd": "0.0765",
+   "sats": "145",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.085",
+   "paid_usd": "0.0765",
+   "sats": "145",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.085",
+   "paid_usd": "0.0765",
+   "sats": "145",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-realism",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0901,
+  "base": {
+   "status": 402,
+   "usd": "0.0901",
+   "paid_usd": "0.08109",
+   "sats": "154",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0901",
+   "paid_usd": "0.08109",
+   "sats": "154",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0901",
+   "paid_usd": "0.08109",
+   "sats": "154",
+   "err": null
+  }
+ },
+ {
+  "model": "hidream-e1-1",
+  "resolution": null,
+  "catalog_usd": null,
+  "base": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.06",
+   "paid_usd": "0.054",
+   "sats": "103",
+   "err": null
+  }
+ },
+ {
+  "model": "dall-e-3",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.068,
+  "base": {
+   "status": 402,
+   "usd": "0.068",
+   "paid_usd": "0.0612",
+   "sats": "116",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.068",
+   "paid_usd": "0.0612",
+   "sats": "116",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.068",
+   "paid_usd": "0.0612",
+   "sats": "116",
+   "err": null
+  }
+ },
+ {
+  "model": "dall-e-3-hd",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.136,
+  "base": {
+   "status": 402,
+   "usd": "0.068",
+   "paid_usd": "0.0612",
+   "sats": "116",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.068",
+   "paid_usd": "0.0612",
+   "sats": "116",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.068",
+   "paid_usd": "0.0612",
+   "sats": "116",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-dev-image-to-image",
+  "resolution": "auto",
+  "catalog_usd": 0.051,
+  "base": {
+   "status": 402,
+   "usd": "0.051",
+   "paid_usd": "0.0459",
+   "sats": "87",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.051",
+   "paid_usd": "0.0459",
+   "sats": "87",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.051",
+   "paid_usd": "0.0459",
+   "sats": "87",
+   "err": null
+  }
+ },
+ {
+  "model": "stable-diffusion-v35-large/turbo",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0255,
+  "base": {
+   "status": 402,
+   "usd": "0.0255",
+   "paid_usd": "0.02295",
+   "sats": "44",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0255",
+   "paid_usd": "0.02295",
+   "sats": "44",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0255",
+   "paid_usd": "0.02295",
+   "sats": "44",
+   "err": null
+  }
+ },
+ {
+  "model": "playground-v25",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0085,
+  "base": {
+   "status": 402,
+   "usd": "0.0085",
+   "paid_usd": "0.00765",
+   "sats": "15",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0085",
+   "paid_usd": "0.00765",
+   "sats": "15",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0085",
+   "paid_usd": "0.00765",
+   "sats": "15",
+   "err": null
+  }
+ },
+ {
+  "model": "sd3_base_medium.safetensors",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.01785,
+  "base": {
+   "status": 402,
+   "usd": "0.006366",
+   "paid_usd": "0.0057294",
+   "sats": "11",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.006366",
+   "paid_usd": "0.0057294",
+   "sats": "11",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.006366",
+   "paid_usd": "0.0057294",
+   "sats": "11",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-schnell",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0085,
+  "base": {
+   "status": 402,
+   "usd": "0.0085",
+   "paid_usd": "0.00765",
+   "sats": "15",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0085",
+   "paid_usd": "0.00765",
+   "sats": "15",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0085",
+   "paid_usd": "0.00765",
+   "sats": "15",
+   "err": null
+  }
+ },
+ {
+  "model": "fast-sdxl",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  }
+ },
+ {
+  "model": "flux-pro",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.068,
+  "base": {
+   "status": 402,
+   "usd": "0.055",
+   "paid_usd": "0.0495",
+   "sats": "94",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.055",
+   "paid_usd": "0.0495",
+   "sats": "94",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.055",
+   "paid_usd": "0.0495",
+   "sats": "94",
+   "err": null
+  }
+ },
+ {
+  "model": "auto-image-selection",
+  "resolution": "1024x1024",
+  "catalog_usd": 0,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': {'message': 'auto-image-selection requires an API key. Choose a specific image model to pay with x402.', 'type': 'invalid_request_error', 'code': 'mod"
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': {'message': 'auto-image-selection requires an API key. Choose a specific image model to pay with x402.', 'type': 'invalid_request_error', 'code': 'mod"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': {'message': 'auto-image-selection requires an API key. Choose a specific image model to pay with x402.', 'type': 'invalid_request_error', 'code': 'mod"
+  }
+ },
+ {
+  "model": "hidream-i1-fast",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0034,
+  "base": {
+   "status": 402,
+   "usd": "0.0034",
+   "paid_usd": "0.00306",
+   "sats": "6",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0034",
+   "paid_usd": "0.00306",
+   "sats": "6",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0034",
+   "paid_usd": "0.00306",
+   "sats": "6",
+   "err": null
+  }
+ },
+ {
+  "model": "juggernaut-z",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.025415,
+  "base": {
+   "status": 402,
+   "usd": "0.025415",
+   "paid_usd": "0.0228735",
+   "sats": "44",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.025415",
+   "paid_usd": "0.0228735",
+   "sats": "44",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "juggernaut-pro-flux",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.017,
+  "base": {
+   "status": 402,
+   "usd": "0.017",
+   "paid_usd": "0.0153",
+   "sats": "29",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.017",
+   "paid_usd": "0.0153",
+   "sats": "29",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.017",
+   "paid_usd": "0.0153",
+   "sats": "29",
+   "err": null
+  }
+ },
+ {
+  "model": "juggernaut-lightning-flux",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0085,
+  "base": {
+   "status": 402,
+   "usd": "0.0085",
+   "paid_usd": "0.00765",
+   "sats": "15",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0085",
+   "paid_usd": "0.00765",
+   "sats": "15",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0085",
+   "paid_usd": "0.00765",
+   "sats": "15",
+   "err": null
+  }
+ },
+ {
+  "model": "fluently-xl",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  }
+ },
+ {
+  "model": "rev-animated",
+  "resolution": "512x512",
+  "catalog_usd": 0.0017,
+  "base": {
+   "status": 402,
+   "usd": "0.0017",
+   "paid_usd": "0.00153",
+   "sats": "3",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0017",
+   "paid_usd": "0.00153",
+   "sats": "3",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0017",
+   "paid_usd": "0.00153",
+   "sats": "3",
+   "err": null
+  }
+ },
+ {
+  "model": "proteus",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0034,
+  "base": {
+   "status": 402,
+   "usd": "0.0034",
+   "paid_usd": "0.00306",
+   "sats": "6",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0034",
+   "paid_usd": "0.00306",
+   "sats": "6",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0034",
+   "paid_usd": "0.00306",
+   "sats": "6",
+   "err": null
+  }
+ },
+ {
+  "model": "dreamshaper-xl",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  }
+ },
+ {
+  "model": "dreamshaper-v1",
+  "resolution": "512x512",
+  "catalog_usd": 0.0034,
+  "base": {
+   "status": 402,
+   "usd": "0.0034",
+   "paid_usd": "0.00306",
+   "sats": "6",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0034",
+   "paid_usd": "0.00306",
+   "sats": "6",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0034",
+   "paid_usd": "0.00306",
+   "sats": "6",
+   "err": null
+  }
+ },
+ {
+  "model": "boltning",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  }
+ },
+ {
+  "model": "stoiqo-new-reality",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  }
+ },
+ {
+  "model": "pixelwave",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "atomix-xl",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "cyberrealistic-pony-v9",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "cyberrealistic-xl",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "crystal-clear-xlightning",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "2dn-pony-v2",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "miusmius-xl",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "aniflatmix-anime",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "animagine-xl-31",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "aniflatmix-anime-sfwnsfw",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "infinite-illustrious",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "stable-diffusion-xl-turbo",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "hassaku-hentai",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "nsfw-gen-illustrious",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "artiwaifu-diffusion",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "wai-illustrious-sdxl",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "crystal-clear-xl",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "realpony-xl",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ },
+ {
+  "model": "custom-civitai",
+  "resolution": "1024x1024",
+  "catalog_usd": null,
+  "base": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': {'message': 'Choose a CivitAI model before generating.', 'type': 'validation_error', 'parameter': 'customCivitaiAir', 'code': 'missing_custom_model'}}"
+  },
+  "ref1": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': {'message': 'Choose a CivitAI model before generating.', 'type': 'validation_error', 'parameter': 'customCivitaiAir', 'code': 'missing_custom_model'}}"
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': {'message': 'Choose a CivitAI model before generating.', 'type': 'validation_error', 'parameter': 'customCivitaiAir', 'code': 'missing_custom_model'}}"
+  }
+ },
+ {
+  "model": "persona:376130@2456367",
+  "resolution": "1024x1024",
+  "catalog_usd": 0.0051,
+  "base": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref1": {
+   "status": 402,
+   "usd": "0.0051",
+   "paid_usd": "0.00459",
+   "sats": "9",
+   "err": null
+  },
+  "ref2": {
+   "status": 400,
+   "usd": null,
+   "paid_usd": null,
+   "sats": null,
+   "err": "{'error': 'Too many input images. This model accepts up to 1 input image.', 'code': 'IMAGE_INPUT_TOO_MANY'}"
+  }
+ }
+]
